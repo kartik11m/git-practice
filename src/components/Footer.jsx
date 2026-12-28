@@ -10,7 +10,7 @@ function Footer() {
       }}
     >
       <p>© GitHub Practice Project</p>
-      <p>Developed by our amazing team.</p>
+      <p>Built by our collaborative development team.</p>
     </footer>
   );
 }
