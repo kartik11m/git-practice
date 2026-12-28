@@ -7,7 +7,7 @@ function N() {
       display: "flex",
       justifyContent: "space-between"
     }}>
-      <h2>GitHub Practice</h2>
+      <h2>GitHub Team</h2>
 
       <div>
         <span>Home</span>
